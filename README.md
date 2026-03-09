@@ -11,8 +11,18 @@ The robot operates in three different modes:
 
 The system integrates sensors, actuators, and wireless communication modules to create an interactive robotics platform for learning embedded systems and automation.
 
+## Getting Started
 
-# Features 
+1. Clone the repository
+2. Open the Arduino IDE
+3. Connect the Arduino Uno via USB
+4. Open one of the sketches in the `code/` folder
+5. Select the correct COM port and upload the program
+
+For Bluetooth mode, pair the HC-05 module with your phone and use a Bluetooth controller app.
+
+
+## Features 
 • Autonomous obstacle detection and avoidance
 • Smartphone control using Bluetooth (HC-05)
 • Voice command control via Android app
@@ -20,7 +30,7 @@ The system integrates sensors, actuators, and wireless communication modules to 
 • Four-wheel robotic chassis
 • Modular hardware design for upgrades
 
-# Hardware used
+## Hardware used
 • Arduino Uno
 • HC-SR04 Ultrasonic Sensor
 • SG90 Servo Motor
@@ -31,19 +41,19 @@ The system integrates sensors, actuators, and wireless communication modules to 
 • Battery Pack (9V / 12V)
 • Jumper Wires
 
-# Software used
+## Software used
 • Arduino IDE
 • Bluetooth Controller App
 • Voice Command Android App
 • Arduino Serial Monitor
 
-# Future scope
+## Future scope
 • Add ESP8266 or ESP32 for Wi-Fi control
 • Implement camera-based navigation
 • Improve voice recognition using AI models
 • Add IoT dashboard for remote monitoring
 • Integrate machine learning for smarter obstacle detection
 
-# Credits
+## Credits
 • Jeevan Jaikumar
 • Harsh Jangir 
